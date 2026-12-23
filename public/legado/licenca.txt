@@ -1,0 +1,3 @@
+LEGADO-LICENCA
+ativo=1
+desativados=
